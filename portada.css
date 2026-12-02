@@ -1,0 +1,91 @@
+
+.portada {
+    background: #F8F9F6;
+    color: #183B48;
+    border-top: 7px solid #183B48;
+    font-family: Arial, sans-serif;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.portada .coleccion {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #526C73;
+    margin: 40px 40px 0;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #BCC9CA;
+}
+
+.portada .titulo-python {
+    font-size: clamp(65px, 12vw, 110px);
+    font-weight: 800;
+    letter-spacing: -4px;
+    line-height: 1.2;
+    margin: 30px 35px 0;
+}
+
+.portada .acento {
+    width: 65px;
+    height: 5px;
+    background: #D9AE5F;
+    margin: 15px 40px;
+}
+
+.portada .subtitulo-portada {
+    font-size: 30px;
+    margin: 25px 40px 10px;
+}
+
+.portada .descripcion-portada {
+    font-size: 17px;
+    color: #526C73;
+    margin: 10px 40px 35px;
+}
+
+.portada .panel-portada {
+    background: #183B48;
+    color: #B9D2D4;
+    text-align: center;
+    padding: 45px 20px;
+    letter-spacing: 2px;
+}
+
+.portada .simbolo-portada {
+    background: #F8F9F6;
+    color: #183B48;
+    font-family: monospace;
+    font-size: 65px;
+    font-weight: bold;
+    width: 150px;
+    margin: 0 auto 30px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow:
+        -65px -12px 0 #487989,
+         65px  12px 0 #D9AE5F;
+}
+
+.portada .boton-portada {
+    display: inline-block;
+    background: #D9AE5F;
+    color: #183B48;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: normal;
+    padding: 14px 25px;
+    border-radius: 5px;
+    margin-top: 25px;
+    transition: background 0.2s ease;
+}
+
+.portada .boton-portada:hover {
+    background: #F8F9F6;
+}
+
+.portada .autoria-portada {
+    padding: 35px 40px;
+    font-size: 14px;
+    line-height: 2;
+}

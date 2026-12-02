@@ -1,0 +1,34 @@
+
+---
+title: "Temario general"
+toc: false
+---
+
+::: {.temario}
+
+Recopilaciones de actividades matemáticas con Python.
+
+<details class="recopilacion">
+<summary>01 — Recopilación 1</summary>
+
+- [Modelado de ecuaciones diferenciales](Cuadernodeprueba.html)
+
+</details>
+
+<details class="recopilacion">
+<summary>02 — Recopilación 2</summary>
+
+- Actividades pendientes.
+
+</details>
+
+<details class="recopilacion">
+<summary>03 — Recopilación 3</summary>
+
+- Actividades pendientes.
+
+</details>
+
+[Volver a la portada](index.html){.boton-portada}
+
+:::

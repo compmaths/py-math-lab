@@ -1,0 +1,51 @@
+
+---
+toc: false
+---
+
+# Portada {.unnumbered}
+
+::: {.portada}
+
+::: {.coleccion}
+COLECCIÓN DE RECURSOS DOCENTES
+:::
+
+::: {.titulo-python}
+Python
+:::
+
+::: {.acento}
+:::
+
+::: {.subtitulo-portada}
+Actividades y recursos docentes
+:::
+
+::: {.descripcion-portada}
+Cálculo científico y matemático con software libre
+:::
+
+::: {.panel-portada}
+
+::: {.simbolo-portada}
+&lt;/&gt;
+:::
+
+APRENDER · PROGRAMAR · ENSEÑAR
+
+[Ver temario](temario.html){.boton-portada}
+
+:::
+
+::: {.autoria-portada}
+
+DE PROFESORES PARA PROFESORES
+
+**Equipo docente**
+
+Primera edición · 2026
+
+:::
+
+:::

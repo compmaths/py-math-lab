@@ -1,0 +1,71 @@
+
+/* ==================================
+   PALETA CROMÁTICA
+   ================================== */
+
+:root {
+    --principal: #183B48;
+    --secundario: #487989;
+    --acento: #D9AE5F;
+    --fondo: #EAF2F4;
+    --texto: #263238;
+}
+
+/* Documento general */
+
+body {
+    color: var(--texto);
+    line-height: 1.7;
+}
+
+/* Cabecera del documento */
+
+#title-block-header {
+    background-color: var(--principal);
+    color: white;
+    padding: 30px;
+    border-radius: 8px;
+    border-bottom: 5px solid var(--acento);
+}
+
+#title-block-header h1,
+#title-block-header .subtitle {
+    color: white;
+}
+
+/* Títulos de los ejercicios */
+
+h2 {
+    color: var(--principal);
+    background-color: var(--fondo);
+    border-left: 5px solid var(--secundario);
+    padding: 15px;
+    border-radius: 4px;
+}
+
+/* Apartados */
+
+h3 {
+    color: var(--secundario);
+    margin-top: 25px;
+}
+
+/* Fórmulas matemáticas */
+
+.math.display {
+    padding: 15px;
+}
+
+/* Bloques de código */
+
+pre {
+    background-color: #F4F6F8;
+    border-radius: 6px;
+}
+
+/* Tablas */
+
+thead {
+    background-color: var(--principal);
+    color: white;
+}

@@ -1,0 +1,37 @@
+.temario {
+    max-width: 900px;
+    margin: 30px auto;
+    color: #183B48;
+}
+
+.recopilacion {
+    background: #F8F9F6;
+    border: 1px solid #D5DFE1;
+    border-left: 5px solid #487989;
+    border-radius: 8px;
+    margin: 20px 0;
+    padding: 20px;
+}
+
+.recopilacion summary {
+    font-size: 21px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.recopilacion:hover {
+    background: #EAF2F4;
+}
+
+.recopilacion[open] {
+    border-left-color: #D9AE5F;
+}
+
+.recopilacion a {
+    color: #487989;
+    text-decoration: none;
+}
+
+.recopilacion a:hover {
+    text-decoration: underline;
+}

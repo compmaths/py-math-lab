@@ -1,0 +1,62 @@
+
+---
+title: "Modelado de Ecuaciones Diferenciales"
+subtitle: "Grado en Ciencias del Mar"
+author: "[Nombre y apellidos]"
+date: today
+lang: es
+jupyter: python3
+
+format:
+  html:
+    css: estilo.css
+    toc: true
+    code-copy: true
+  pdf: default
+  ipynb: default
+---
+
+**Asignatura:** Ecuaciones Diferenciales Ordinarias
+
+## Ejercicio 1: Recuperación de biomasa
+
+### Enunciado
+
+En una reserva marina se introduce una especie
+(*Sparus aurata*). Se estima que su crecimiento
+sigue un modelo logístico limitado por los
+recursos del arrecife.
+
+### Datos
+
+- Biomasa inicial: $P_0 = 50$ kg.
+- Tasa de crecimiento: $r = 0.5$ año$^{-1}$.
+- Capacidad de carga: $K = 1000$ kg.
+
+La ecuación diferencial es:
+
+$$
+\frac{dP}{dt} = 0.5P
+\left(1-\frac{P}{1000}\right)
+$$
+
+### Se pide
+
+1. Modelar la evolución a 30 años.
+2. Generar la animación de la curva $P(t)$.
+3. Interpretar la estabilidad del sistema.
+
+### Planteamiento del problema
+
+La ecuación diferencial ordinaria que describe
+el crecimiento logístico es:
+
+$$
+\frac{dP}{dt} = rP\left(1-\frac{P}{K}\right)
+$$
+
+Donde:
+
+- $P(t)$: biomasa en el instante $t$.
+- $r$: tasa de crecimiento.
+- $K$: capacidad de carga del sistema.
