@@ -16,6 +16,7 @@
 body {
     color: var(--texto);
     line-height: 1.7;
+    background-color: var(--fondo);
 }
 
 /* Cabecera del documento */

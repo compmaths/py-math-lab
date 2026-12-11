@@ -3,8 +3,6 @@
 toc: false
 ---
 
-# Portada {.unnumbered}
-
 ::: {.portada}
 
 ::: {.coleccion}
